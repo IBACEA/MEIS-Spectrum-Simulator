@@ -7,13 +7,14 @@ All the Following files must be present in the same directory:
 - meisv91.EXE       (the program to be executed)
 - MEIS.DON          (a text file which describes the experiment and the sample)
 - isotopes.DAT      (a file containing the natural isotops of each element)
-- dEdxfp_He.DAT     (a file containing the stopping power of He in all elements)
-- dEdxfp_H.DAT      (a file containing the stopping power of H in all elements)
-- dEdxfp_D.DAT      (a file containing the stopping power of D in all elements)
-- dEdxfp_C.DAT      (a file containing the stopping power of C in all elements)
-- dEdxfp_N.DAT      (a file containing the stopping power of N in all elements)
-- dEdxfp_O.DAT      (a file containing the stopping power of O in all elements)
+- dEdxfp_He.DAT		(a file containing the stopping power of He in all elements)
+- dEdxfp_H.DAT		(a file containing the stopping power of H in all elements)
+- dEdxfp_D.DAT		(a file containing the stopping power of D in all elements)
+- dEdxfp_C.DAT		(a file containing the stopping power of C in all elements)
+- dEdxfp_N.DAT		(a file containing the stopping power of N in all elements)
+- dEdxfp_O.DAT		(a file containing the stopping power of O in all elements)
 
+## Input file description
 MEISV91 opens an input text file "MEIS.DON" which describes the experiment and the sample:
 
 For each line in this file, the first 33 characters are treated as comments.
@@ -22,7 +23,6 @@ The code processes the information starting from the 34th character of each line
 
 If you increase the length of the comment section, the code returns an error.
 
-## Input file description		
 The 10 first lines describe the MEIS experiment as follows:
  
     Incident particle (N,O,He,C,D,H)   He         (ion employed in the experiment)
@@ -51,7 +51,7 @@ Starting at line 12, there is a series of 5 lines for each of the layers under c
     Channeling coefficient       (%)   100       (a channeling coefficient in %, 100 for a random Spectrum or less for a channeled one)
 
 ## Output file description
-MEISV91 code generates:
+MEISV91 generates:
 
 - an output text file "MEIS-full-spectrum.TXT" which corresponds to the MEIS simulated spectrum
 - a short simulation report "MEIS-report.TXT"
