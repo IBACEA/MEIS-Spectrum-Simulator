@@ -15,7 +15,7 @@ All the Following files must be present in the same directory:
 - dEdxfp_O.DAT		(a file containing the stopping power of O in all elements)
 
 ### Input file description
-MEISV91 opens an input text file "MEIS.DON" which describes the experiment and the sample:
+#### MEISV91 opens an input text file "MEIS.DON" which describes the experiment and the sample:
 
 - For each line in this file, the first 33 characters are treated as comments.
 - The code processes the information starting from the 34th character of each line.
