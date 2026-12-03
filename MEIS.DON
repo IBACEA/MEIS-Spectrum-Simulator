@@ -1,0 +1,31 @@
+ Incident particle (N,O,He,C,D,H)       He  
+ Incident ion energy        (keV)       80  
+ Background noise level                 0.0  
+ Detector angle             (deg)       90  
+ Horizontal target angle    (deg)       75.0  
+ Vertical target angle      (deg)       3.0  
+ Detector resolution          (%)       0.35  
+ Thickness of a slice        (nm)       0.25  
+ Charge fraction Correction (Y/N)       Y  
+ Generation of subspectra   (Y/N)       Y 
+ Number of layers in sample            	4  
+ Element symbols in layer      01       Te Se  
+ Composition                            0.5 0.5  
+ Density                  (g/cm3)       6.4  
+ Thickness of layer          (nm)       0.1216  
+ Channeling coefficient       (%)       100  
+ Element symbols in layer      01       Pt
+ Composition                            1.0
+ Density                  (g/cm3)       7.1
+ Thickness of layer          (nm)       0.1216
+ Channeling coefficient       (%)       100
+ Element symbols in layer      01       Te Se
+ Composition                            0.5 0.5
+ Density                  (g/cm3)       6.4
+ Thickness of layer          (nm)       0.1216
+ Channeling coefficient       (%)       100
+ Element symbols in layer      01       Si C
+ Composition                            0.5 0.5
+ Density                  (g/cm3)       3.16
+ Thickness of layer          (nm)       500.0
+ Channeling coefficient       (%)       100
